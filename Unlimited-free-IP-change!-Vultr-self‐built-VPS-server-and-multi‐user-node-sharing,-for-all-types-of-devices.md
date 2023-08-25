@@ -9,7 +9,7 @@ If you really don’t want to build your own and want to use the airport, then I
 
 PS: If you want the VPS of the high-end CN2-GIA line and pursue the ultimate speed, you can also consider using the Bricklayer VPS. Bricklayer VPS CN2-GIA line purchase direct
 
-Check server status
+# Check server status
 After the Vultr VPS server is opened, there is a chance that the blocked IP will be allocated, but the advantage is that Vultr is billed by the hour, so the machine can be destroyed at any time for new IP allocation (the new machine can be destroyed after 5 minutes).
 
 About 3-5 minutes after the machine is turned on (it must be tested after 3-5 minutes, as the newly created machine is being initialized), copy the IP of the machine to the following website for ping detection, if it can be detected, it means that the IP is available, otherwise, Destroy the machine, start again according to the previous steps of creating a new machine, and then check the IP until the IP is available. PING tool: ping tool (check whether the server IP is available)
