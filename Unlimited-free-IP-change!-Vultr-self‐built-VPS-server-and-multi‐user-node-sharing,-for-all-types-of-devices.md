@@ -7,8 +7,7 @@ For the vast majority of users for the first time using a VPS service the Vultr 
 
 If you really don’t want to build your own and want to use the airport, then I recommend you to use the official JMS airport of the Bricklayer, which is very stable and does not run away! Bricklayer JMS airport uses a graphic guide! click me~
 
-PS: If you want the VPS of the high-end CN2-GIA line and pursue the ultimate speed, you can also consider using the Bricklayer VPS. Bricklayer VPS CN2-GIA line purchase direct
-
+PS: If you want the VPS of the high-end CN2-GIA line and pursue the ultimate speed, you can also consider using the [BandwagonHost VPS](https://bandwagonhost.com/aff.php?aff=72339).
 # Check server status
 After the Vultr VPS server is opened, there is a chance that the blocked IP will be allocated, but the advantage is that Vultr is billed by the hour, so the machine can be destroyed at any time for new IP allocation (the new machine can be destroyed after 5 minutes).
 
