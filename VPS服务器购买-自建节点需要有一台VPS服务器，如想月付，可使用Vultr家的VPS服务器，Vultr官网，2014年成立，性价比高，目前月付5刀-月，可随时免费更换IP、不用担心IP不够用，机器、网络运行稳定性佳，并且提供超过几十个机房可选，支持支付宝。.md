@@ -1,0 +1,3 @@
+# VPS server purchase
+
+Self-built nodes need a VPS server. If you want to pay monthly, you can use Vultr’s VPS server. Vultr is an official VPS Service provider, established in 2014, and is cost-effective. Currently, the monthly payment is 5 dollars per month, and the IP can be changed for free at any time. Don’t worry about not having enough IP It is easy to use, the network is stable, and it provides more than dozens of Servers to choose from, and supports multiple payment method such as Alipay, credit/debit cards, PayPal, and Crypto.
